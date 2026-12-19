@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy: #6E0C10;
+  --color-brick: #85150F;
+  --color-cream: #FAF1DF;
+  --color-beige: #EFE6D8;
+  --color-rose: #DFA5A0;
+  --color-ochre: #D08F33;
+  --color-ink: #2D1214;
+  --color-ink-muted: #6B4C4E;
+
+  --font-serif: var(--font-fraunces), Georgia, Cambria, "Times New Roman", serif;
+  --font-script: var(--font-caveat), "Brush Script MT", cursive;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  --header-h: 5rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-h: 6rem;
+  }
+}
+
+@layer base {
+  html {
+    scroll-padding-top: var(--header-h);
+    background-color: #FAF1DF;
+    color: #2D1214;
+  }
+
+  section[id] {
+    scroll-margin-top: var(--header-h);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF1DF;
+    color: #2D1214;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Accessible visible focus rings */
+  :focus-visible {
+    outline: 2px solid #D08F33;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle gingham border accent (never behind body text) */
+.gingham-accent {
+  background-color: #FAF1DF;
+  background-image:
+    linear-gradient(90deg, rgba(223, 165, 160, 0.28) 50%, transparent 50%),
+    linear-gradient(rgba(223, 165, 160, 0.28) 50%, transparent 50%);
+  background-size: 20px 20px;
+}
+
+/* Selective paper grain overlay for decorative bands */
+.paper-grain {
+  background-image: radial-gradient(rgba(110, 12, 16, 0.04) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+/* Soft feathered edge mask for the mascot frame canvas */
+.mascot-canvas-mask {
+  -webkit-mask-image: radial-gradient(ellipse 88% 88% at 50% 50%, #000 66%, transparent 98%);
+  mask-image: radial-gradient(ellipse 88% 88% at 50% 50%, #000 66%, transparent 98%);
+}
+
+/* Subtle ambient lantern flicker on the hero */
+@keyframes lantern-flicker {
+  0%, 100% {
+    opacity: 0.72;
+  }
+  35% {
+    opacity: 0.92;
+  }
+  55% {
+    opacity: 0.65;
+  }
+  80% {
+    opacity: 0.88;
+  }
+}
+
+.animate-lantern-flicker {
+  animation: lantern-flicker 5.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-lantern-flicker {
+    animation: none;
+    opacity: 0.8;
+  }
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  background-color: #6E0C10;
+  color: #FAF1DF;
+  font-weight: 600;
+  border-radius: 0 0 0.5rem 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}

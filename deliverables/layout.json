@@ -1,0 +1,302 @@
+{
+  "imageWidth": 1536,
+  "imageHeight": 1024,
+  "items": [
+    {
+      "num": 1,
+      "slug": "envelope",
+      "name": "Envelope",
+      "corners": {
+        "TL": [
+          100,
+          95
+        ],
+        "TR": [
+          455,
+          0
+        ],
+        "BR": [
+          540,
+          335
+        ],
+        "BL": [
+          150,
+          400
+        ]
+      },
+      "tiltDeg": -14.98,
+      "widthPx": 381,
+      "heightPx": 327,
+      "center": {
+        "x": 311,
+        "y": 208
+      },
+      "normalizedBox": {
+        "x": 0.0785,
+        "y": 0.0435,
+        "w": 0.248,
+        "h": 0.3193,
+        "rotateDeg": -14.98
+      }
+    },
+    {
+      "num": 2,
+      "slug": "stickers",
+      "name": "Sticker sheet",
+      "corners": {
+        "TL": [
+          155,
+          430
+        ],
+        "TR": [
+          520,
+          315
+        ],
+        "BR": [
+          682,
+          828
+        ],
+        "BL": [
+          248,
+          872
+        ]
+      },
+      "tiltDeg": -17.49,
+      "widthPx": 409,
+      "heightPx": 495,
+      "center": {
+        "x": 401,
+        "y": 611
+      },
+      "normalizedBox": {
+        "x": 0.1279,
+        "y": 0.355,
+        "w": 0.2663,
+        "h": 0.4834,
+        "rotateDeg": -17.49
+      }
+    },
+    {
+      "num": 3,
+      "slug": "postcards",
+      "name": "Postcard",
+      "corners": {
+        "TL": [
+          550,
+          0
+        ],
+        "TR": [
+          1030,
+          105
+        ],
+        "BR": [
+          960,
+          406
+        ],
+        "BL": [
+          555,
+          285
+        ]
+      },
+      "tiltDeg": 12.34,
+      "widthPx": 457,
+      "heightPx": 297,
+      "center": {
+        "x": 774,
+        "y": 199
+      },
+      "normalizedBox": {
+        "x": 0.3551,
+        "y": 0.0493,
+        "w": 0.2975,
+        "h": 0.29,
+        "rotateDeg": 12.34
+      }
+    },
+    {
+      "num": 4,
+      "slug": "bookmarks",
+      "name": "Bookmark",
+      "corners": {
+        "TL": [
+          1035,
+          88
+        ],
+        "TR": [
+          1197,
+          118
+        ],
+        "BR": [
+          1100,
+          558
+        ],
+        "BL": [
+          940,
+          502
+        ]
+      },
+      "tiltDeg": 10.49,
+      "widthPx": 167,
+      "heightPx": 438,
+      "center": {
+        "x": 1068,
+        "y": 317
+      },
+      "normalizedBox": {
+        "x": 0.641,
+        "y": 0.0957,
+        "w": 0.1087,
+        "h": 0.4277,
+        "rotateDeg": 10.49
+      }
+    },
+    {
+      "num": 5,
+      "slug": "word-search",
+      "name": "Word search",
+      "corners": {
+        "TL": [
+          1245,
+          108
+        ],
+        "TR": [
+          1520,
+          172
+        ],
+        "BR": [
+          1420,
+          622
+        ],
+        "BL": [
+          1135,
+          568
+        ]
+      },
+      "tiltDeg": 13.1,
+      "widthPx": 286,
+      "heightPx": 467,
+      "center": {
+        "x": 1330,
+        "y": 368
+      },
+      "normalizedBox": {
+        "x": 0.7728,
+        "y": 0.1313,
+        "w": 0.1862,
+        "h": 0.4561,
+        "rotateDeg": 13.1
+      }
+    },
+    {
+      "num": 6,
+      "slug": "punchcard",
+      "name": "Punch card",
+      "corners": {
+        "TL": [
+          565,
+          452
+        ],
+        "TR": [
+          888,
+          395
+        ],
+        "BR": [
+          918,
+          595
+        ],
+        "BL": [
+          628,
+          678
+        ]
+      },
+      "tiltDeg": -10.01,
+      "widthPx": 315,
+      "heightPx": 218,
+      "center": {
+        "x": 750,
+        "y": 530
+      },
+      "normalizedBox": {
+        "x": 0.3857,
+        "y": 0.4111,
+        "w": 0.2051,
+        "h": 0.2129,
+        "rotateDeg": -10.01
+      }
+    },
+    {
+      "num": 7,
+      "slug": "art-prints",
+      "name": "Art print",
+      "corners": {
+        "TL": [
+          905,
+          524
+        ],
+        "TR": [
+          1240,
+          585
+        ],
+        "BR": [
+          1148,
+          1010
+        ],
+        "BL": [
+          800,
+          935
+        ]
+      },
+      "tiltDeg": 10.32,
+      "widthPx": 348,
+      "heightPx": 430,
+      "center": {
+        "x": 1023,
+        "y": 764
+      },
+      "normalizedBox": {
+        "x": 0.5527,
+        "y": 0.5361,
+        "w": 0.2266,
+        "h": 0.4199,
+        "rotateDeg": 10.32
+      }
+    },
+    {
+      "num": 8,
+      "slug": "bill",
+      "name": "Bill / receipt",
+      "corners": {
+        "TL": [
+          1262,
+          595
+        ],
+        "TR": [
+          1485,
+          645
+        ],
+        "BR": [
+          1405,
+          1000
+        ],
+        "BL": [
+          1188,
+          955
+        ]
+      },
+      "tiltDeg": 12.64,
+      "widthPx": 225,
+      "heightPx": 366,
+      "center": {
+        "x": 1335,
+        "y": 799
+      },
+      "normalizedBox": {
+        "x": 0.7959,
+        "y": 0.6016,
+        "w": 0.1465,
+        "h": 0.3574,
+        "rotateDeg": 12.64
+      }
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "categories": [
+    {
+      "id": "cat-stickers",
+      "name": "Stickers",
+      "slug": "stickers",
+      "description": "Die-cut sticker sheets and cosy café decals for your journal and letters.",
+      "hotspot_x": 0.1279,
+      "hotspot_y": 0.355,
+      "hotspot_w": 0.2663,
+      "hotspot_h": 0.4834,
+      "rotate_deg": -17.49,
+      "cutout_url": "/shop/stickers.png",
+      "blank_cutout_url": "/shop/stickers-blank.png",
+      "sort_order": 1,
+      "active": true,
+      "coming_soon": false
+    },
+    {
+      "id": "cat-postcards",
+      "name": "Postcards",
+      "slug": "postcards",
+      "description": "Thick, textured café postcards ready to frame or post to a friend.",
+      "hotspot_x": 0.3551,
+      "hotspot_y": 0.0493,
+      "hotspot_w": 0.2975,
+      "hotspot_h": 0.29,
+      "rotate_deg": 12.34,
+      "cutout_url": "/shop/postcards.png",
+      "blank_cutout_url": "/shop/postcards-blank.png",
+      "sort_order": 2,
+      "active": true,
+      "coming_soon": false
+    },
+    {
+      "id": "cat-punchcard",
+      "name": "Punchcard",
+      "slug": "punchcard",
+      "description": "Collect stamps from our imaginary café with every monthly parcel.",
+      "hotspot_x": 0.3857,
+      "hotspot_y": 0.4111,
+      "hotspot_w": 0.2051,
+      "hotspot_h": 0.2129,
+      "rotate_deg": -10.01,
+      "cutout_url": "/shop/punchcard.png",
+      "blank_cutout_url": "/shop/punchcard-blank.png",
+      "sort_order": 3,
+      "active": true,
+      "coming_soon": false
+    },
+    {
+      "id": "cat-bookmarks",
+      "name": "Bookmarks",
+      "slug": "bookmarks",
+      "description": "Ribbon-topped bookmarks for slow morning reading sessions.",
+      "hotspot_x": 0.641,
+      "hotspot_y": 0.0957,
+      "hotspot_w": 0.1087,
+      "hotspot_h": 0.4277,
+      "rotate_deg": 10.49,
+      "cutout_url": "/shop/bookmarks.png",
+      "blank_cutout_url": "/shop/bookmarks-blank.png",
+      "sort_order": 4,
+      "active": true,
+      "coming_soon": false
+    },
+    {
+      "id": "cat-word-search",
+      "name": "Word search cards",
+      "slug": "word-search",
+      "description": "Playful café-themed puzzle cards printed on warm cream stock.",
+      "hotspot_x": 0.7728,
+      "hotspot_y": 0.1313,
+      "hotspot_w": 0.1862,
+      "hotspot_h": 0.4561,
+      "rotate_deg": 13.1,
+      "cutout_url": "/shop/word-search.png",
+      "blank_cutout_url": "/shop/word-search-blank.png",
+      "sort_order": 5,
+      "active": true,
+      "coming_soon": false
+    },
+    {
+      "id": "cat-art-prints",
+      "name": "Art prints",
+      "slug": "art-prints",
+      "description": "Illustrated mini prints to pin above your desk or tuck into a book.",
+      "hotspot_x": 0.5527,
+      "hotspot_y": 0.5361,
+      "hotspot_w": 0.2266,
+      "hotspot_h": 0.4199,
+      "rotate_deg": 10.32,
+      "cutout_url": "/shop/art-prints.png",
+      "blank_cutout_url": "/shop/art-prints-blank.png",
+      "sort_order": 6,
+      "active": true,
+      "coming_soon": false
+    },
+    {
+      "id": "cat-bill",
+      "name": "Checkout Bill",
+      "slug": "bill",
+      "description": "View your current parcel receipt and proceed to checkout.",
+      "hotspot_x": 0.7959,
+      "hotspot_y": 0.6016,
+      "hotspot_w": 0.1465,
+      "hotspot_h": 0.3574,
+      "rotate_deg": 12.64,
+      "cutout_url": "/shop/bill.png",
+      "blank_cutout_url": "/shop/bill-blank.png",
+      "sort_order": 7,
+      "active": true,
+      "coming_soon": false
+    }
+  ],
+  "items": [
+    {
+      "id": "item-stickers-1",
+      "category_id": "cat-stickers",
+      "name": "Stickers — Placeholder 1",
+      "description": "[PLACEHOLDER] Illustrated café pastry & cup sticker sheet.",
+      "price": 99,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 1,
+      "active": true
+    },
+    {
+      "id": "item-stickers-2",
+      "category_id": "cat-stickers",
+      "name": "Stickers — Placeholder 2",
+      "description": "[PLACEHOLDER] Mascot & gingham bow vinyl stickers.",
+      "price": 99,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 2,
+      "active": true
+    },
+    {
+      "id": "item-postcards-1",
+      "category_id": "cat-postcards",
+      "name": "Postcard — Placeholder 1",
+      "description": "[PLACEHOLDER] Storefront glow illustrated postcard.",
+      "price": 79,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 1,
+      "active": true
+    },
+    {
+      "id": "item-postcards-2",
+      "category_id": "cat-postcards",
+      "name": "Postcard — Placeholder 2",
+      "description": "[PLACEHOLDER] Morning espresso & croissant postcard.",
+      "price": 79,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 2,
+      "active": true
+    },
+    {
+      "id": "item-postcards-3",
+      "category_id": "cat-postcards",
+      "name": "Postcard — Placeholder 3",
+      "description": "[PLACEHOLDER] Quiet corner table postcard.",
+      "price": 79,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 3,
+      "active": true
+    },
+    {
+      "id": "item-punchcard-1",
+      "category_id": "cat-punchcard",
+      "name": "Punchcard — Placeholder 1",
+      "description": "[PLACEHOLDER] Classic 6-stamp café loyalty card.",
+      "price": 49,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 1,
+      "active": true
+    },
+    {
+      "id": "item-punchcard-2",
+      "category_id": "cat-punchcard",
+      "name": "Punchcard — Placeholder 2",
+      "description": "[PLACEHOLDER] Seasonal berry-tart punchcard.",
+      "price": 49,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 2,
+      "active": true
+    },
+    {
+      "id": "item-bookmarks-1",
+      "category_id": "cat-bookmarks",
+      "name": "Bookmark — Placeholder 1",
+      "description": "[PLACEHOLDER] Baker pup bookmark with gingham ribbon.",
+      "price": 89,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 1,
+      "active": true
+    },
+    {
+      "id": "item-bookmarks-2",
+      "category_id": "cat-bookmarks",
+      "name": "Bookmark — Placeholder 2",
+      "description": "[PLACEHOLDER] Café menu die-cut bookmark.",
+      "price": 89,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 2,
+      "active": true
+    },
+    {
+      "id": "item-wordsearch-1",
+      "category_id": "cat-word-search",
+      "name": "Word Search — Placeholder 1",
+      "description": "[PLACEHOLDER] Sunday brunch word search card.",
+      "price": 69,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 1,
+      "active": true
+    },
+    {
+      "id": "item-wordsearch-2",
+      "category_id": "cat-word-search",
+      "name": "Word Search — Placeholder 2",
+      "description": "[PLACEHOLDER] Rainy evening bookshop puzzle card.",
+      "price": 69,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 2,
+      "active": true
+    },
+    {
+      "id": "item-artprints-1",
+      "category_id": "cat-art-prints",
+      "name": "Art Print — Placeholder 1",
+      "description": "[PLACEHOLDER] Good food, good mood A5 print.",
+      "price": 149,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 1,
+      "active": true
+    },
+    {
+      "id": "item-artprints-2",
+      "category_id": "cat-art-prints",
+      "name": "Art Print — Placeholder 2",
+      "description": "[PLACEHOLDER] Evening lanterns at The Crumbs Club print.",
+      "price": 149,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": true,
+      "sort_order": 2,
+      "active": true
+    },
+    {
+      "id": "item-bill-1",
+      "category_id": "cat-bill",
+      "name": "Bill Receipt — Placeholder 1",
+      "description": "[PLACEHOLDER] Vintage café receipt ephemera pad.",
+      "price": 99,
+      "image_url": "/placeholders/item-placeholder.svg",
+      "in_stock": false,
+      "sort_order": 1,
+      "active": true
+    }
+  ],
+  "packs": [
+    {
+      "id": "pack-soft-crumbs",
+      "name": "Soft Crumbs",
+      "tagline": "A little taste of a softer day.",
+      "price": 199,
+      "image_url": "/placeholders/pack-placeholder.svg",
+      "sort_order": 1,
+      "active": true
+    },
+    {
+      "id": "pack-sweet-crumbs",
+      "name": "Sweet Crumbs",
+      "tagline": "A little more to keep and collect.",
+      "price": 399,
+      "image_url": "/placeholders/pack-placeholder.svg",
+      "sort_order": 2,
+      "active": true
+    },
+    {
+      "id": "pack-midnight-craving",
+      "name": "Midnight Craving",
+      "tagline": "The whole little café, delivered.",
+      "price": 749,
+      "image_url": "/placeholders/pack-placeholder.svg",
+      "sort_order": 3,
+      "active": true
+    }
+  ],
+  "packItems": [
+    {
+      "pack_id": "pack-soft-crumbs",
+      "item_label": "Letter from the café",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 1
+    },
+    {
+      "pack_id": "pack-soft-crumbs",
+      "item_label": "Illustrated postcard",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 2
+    },
+    {
+      "pack_id": "pack-soft-crumbs",
+      "item_label": "Freebie stickers",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 3
+    },
+    {
+      "pack_id": "pack-sweet-crumbs",
+      "item_label": "Letter from the café",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 1
+    },
+    {
+      "pack_id": "pack-sweet-crumbs",
+      "item_label": "Illustrated postcard",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 2
+    },
+    {
+      "pack_id": "pack-sweet-crumbs",
+      "item_label": "Sticker sheet",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 3
+    },
+    {
+      "pack_id": "pack-sweet-crumbs",
+      "item_label": "Collectible bookmark",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 4
+    },
+    {
+      "pack_id": "pack-midnight-craving",
+      "item_label": "Letter from the café",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 1
+    },
+    {
+      "pack_id": "pack-midnight-craving",
+      "item_label": "Illustrated postcard",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 2
+    },
+    {
+      "pack_id": "pack-midnight-craving",
+      "item_label": "Sticker sheet",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 3
+    },
+    {
+      "pack_id": "pack-midnight-craving",
+      "item_label": "Collectible bookmark",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 4
+    },
+    {
+      "pack_id": "pack-midnight-craving",
+      "item_label": "Ephemera pack (word search, bill-style receipt, sticker menu)",
+      "photo_url": "/placeholders/item-placeholder.svg",
+      "sort_order": 5
+    }
+  ],
+  "settings": {
+    "shipping_flat": 0,
+    "upi_id": "7838212311@pthdfc",
+    "contact_email": "tarunikag@gmail.com",
+    "contact_phone": "7838212311",
+    "instagram": "@thecrumbsclub [PLACEHOLDER]",
+    "announcement_banner": ""
+  }
+}

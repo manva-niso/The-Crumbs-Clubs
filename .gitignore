@@ -1,0 +1,28 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# build & local state
+/build
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+/.data/
+
+# env files (never commit secrets)
+.env
+.env*.local
+
+# archives & raw zips
+*.zip
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

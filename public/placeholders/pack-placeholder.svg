@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="320" height="240" rx="14" fill="#EFE6D8" />
+  <rect x="12" y="12" width="296" height="216" rx="10" fill="#FAF1DF" stroke="#D08F33" stroke-width="2" stroke-dasharray="6 4" />
+  <rect x="96" y="56" width="128" height="84" rx="8" fill="#DFA5A0" fill-opacity="0.35" stroke="#6E0C10" stroke-width="2" />
+  <path d="M96 64l64 42 64-42" fill="none" stroke="#6E0C10" stroke-width="2" />
+  <text x="160" y="172" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#6E0C10">Happy Mail Pack</text>
+  <text x="160" y="194" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#85150F">[PLACEHOLDER PHOTO]</text>
+</svg>

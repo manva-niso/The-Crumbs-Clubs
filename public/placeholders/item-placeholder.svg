@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <rect width="320" height="320" rx="16" fill="#EFE6D8" />
+  <rect x="14" y="14" width="292" height="292" rx="12" fill="#FAF1DF" stroke="#DFA5A0" stroke-width="2" stroke-dasharray="6 4" />
+  <circle cx="160" cy="132" r="38" fill="#DFA5A0" fill-opacity="0.35" stroke="#6E0C10" stroke-width="2" />
+  <path d="M142 132c0-10 8-18 18-18s18 8 18 18c0 11-18 24-18 24s-18-13-18-24z" fill="#6E0C10" fill-opacity="0.85" />
+  <text x="160" y="206" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#6E0C10">The Crumbs Club</text>
+  <text x="160" y="230" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#85150F">[PLACEHOLDER ART]</text>
+</svg>
