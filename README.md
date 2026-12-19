@@ -15,7 +15,7 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-> **Zero-config local mode:** If Google Sheets, Resend, or Supabase environment variables are omitted, the site runs cleanly using `seed-catalogue.json`, logs emails to stdout, and stores local dev users/orders/messages in `.data/`.
+> **Zero-config local mode:** If Google Sheets, Resend, or Neon environment variables are omitted, the site runs cleanly using `seed-catalogue.json`, logs emails to stdout, and stores local dev users/orders/messages in `.data/`.
 
 ---
 
@@ -30,9 +30,12 @@ Open [http://localhost:3000](http://localhost:3000).
 | `ORDER_TOKEN_SECRET` | HMAC secret for signing order resume tokens | Recommended in prod |
 | `AUTH_SECRET` | Auth.js session encryption secret (`openssl rand -base64 32`) | Recommended in prod |
 | `AUTH_GOOGLE_ID` / `AUTH_GOOGLE_SECRET` | Google OAuth credentials (optional for visitors) | Optional |
-| `SUPABASE_URL` / `SUPABASE_SERVICE_ROLE_KEY` | Persistent DB for users, wishlists & orders | Optional |
+| `NEXTAUTH_URL` | Canonical site URL for Auth.js callbacks (`https://the-crumbs-clubs.vercel.app`) | Recommended in prod |
+| `DATABASE_URL` | Neon Serverless Postgres connection string (users, orders, CMS, media metadata) | Recommended in prod |
+| `AWS_ENDPOINT_URL_S3` / `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` / `AWS_REGION` / `S3_BUCKET` | Neon S3-compatible object storage (`crumbs` bucket) for media & payment proofs | Optional |
 | `RESEND_API_KEY` / `EMAIL_FROM` | Transactional emails (stubbed to console if omitted) | Optional |
 | `NEXT_PUBLIC_SITE_URL` | Canonical site URL for SEO, sitemap, and reset links | Recommended in prod |
+| `ADMIN_PASSCODE` | Passcode for the `/admin` dashboard | Recommended in prod |
 
 ---
 
@@ -74,7 +77,8 @@ Runs:
 ## 5. Visual Tuning Helpers
 
 - `?debug=menu` on `/` draws the `menuRect` overlay over `presenting-menu.webp` for tuning `TOKENS.layout.menuRect` in `src/config/tokens.ts`.
-- `?debug=hotspots` on `/shop` draws all category hotspot bounding boxes and coordinates.
+- `?debug=hotspots` on `/#shop` draws all category hotspot bounding boxes and coordinates.
+- `/admin` opens the owner CMS, Media Library, Order verification, and Google Sheet Sync dashboard.
 
 ---
 

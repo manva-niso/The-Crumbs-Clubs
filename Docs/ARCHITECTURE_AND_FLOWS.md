@@ -14,8 +14,9 @@ flowchart LR
   NextApp -->|"Read Catalogue (60s ISR) + Append Orders/Messages"| GSheet
   GSheet -->|"Mirror Catalogue + Order Statuses"| NeonDB["Neon Serverless Postgres"]
   NextApp -->|"Users, Carts, Wishlists, Orders, Reset Tokens"| NeonDB
-  NextApp -->|"Payment Screenshot Uploads"| NeonS3["Neon S3 Storage (Bucket: crumbs)"]
-  NextApp -->|"Order & Reset Emails (or Console Stub)"| Resend["Resend Email API"]
+  NextApp -->|"Media Library & Payment Proofs"| NeonS3["Neon S3 Storage (Bucket: crumbs)"]
+  NextApp -->|"Order & Reset Emails (Resend or Console Stub)"| Resend["Resend Email API"]
+  Admin["Owner / Admin (/admin)"] -->|"Edit Copy, Upload/Delete Media, Mark PAID"| NextApp
   User -->|"Dynamic UPI QR / Deep Link"| UPI["Customer UPI App (GPay / PhonePe / Paytm)"]
 ```
 
@@ -137,6 +138,7 @@ flowchart TD
 | `/` | ISR (`60s`) | Main scroll-driven site: Hero, About (210-frame canvas), Packs, Shop, Connect, FAQ |
 | `/shop` | Static Redirect | Redirects to `/#shop` so legacy links keep working |
 | `/checkout` | ISR (`60s`) | Address form, server-verified summary, dynamic UPI QR/deep link, UTR + S3 proof submission |
+| `/admin` | Dynamic (Auth Cookie) | Password-protected CMS: Site Content editor, Media Library (Neon S3 + DB), Order verification, Sheet Sync & Integrations status |
 | `/policies` | Static | Shipping & one-month order policies |
 | `/sitemap.xml`, `/robots.txt`, `/icon.svg` | Generated | SEO metadata & brand favicon |
 
@@ -147,10 +149,16 @@ flowchart TD
 | `/api/orders` | `POST` | 8 / min / IP | Re-validates prices, computes shipping, creates `PENDING_PAYMENT` in Neon + Sheet `Orders` |
 | `/api/orders/[orderId]` | `GET`, `PATCH` | 10 / min / IP | `GET` resumes order via HMAC token; `PATCH` submits UTR (`PAYMENT_SUBMITTED`) & flags duplicates |
 | `/api/upload` | `POST` | 10 / min / IP | Uploads optional payment screenshot (`<= 5 MB` PNG/JPG/WebP) to Neon S3 `crumbs` bucket |
+| `/api/media/[...key]` | `GET` | Public | Streams uploaded WebP media & payment proofs from Neon S3 `crumbs` bucket |
 | `/api/revalidate` | `POST` | Secret header | Immediately invalidates `catalogue` cache (`revalidateTag("catalogue", "max")`) |
+| `/api/admin/auth` | `POST`, `DELETE` | Admin cookie | Signs in / out of `/admin` using `ADMIN_PASSCODE` |
+| `/api/admin/content` | `GET`, `PUT` | Admin cookie | Reads/saves `EditableSiteContent` JSON in Neon `site_content` + triggers `/` revalidation |
+| `/api/admin/upload` | `GET`, `POST`, `DELETE` | Admin cookie | Lists, normalizes (WebP via `sharp`) & uploads to Neon S3 + `media_assets`, or deletes from both |
+| `/api/admin/orders` | `GET`, `PATCH` | Admin cookie | Lists orders and updates order status (`PAID` / `CANCELLED`) in Neon + Sheet + sends confirmation email |
 | `/api/auth/[...nextauth]` | `GET`, `POST` | Auth.js | Credentials + optional Google OAuth session endpoints |
 | `/api/auth/register` | `POST` | 10 / min / IP | Registers new user with `bcryptjs` password hash in Neon `users` |
-| `/api/auth/forgot-password` | `POST` | 5 / min / IP | Creates 1-hour reset token in Neon `reset_tokens` & sends email via Resend |
+| `/api/auth/forgot-password` | `POST` | 5 / min / IP | Creates 1-hour reset token in Neon `reset_tokens` & sends email via Resend (`/?reset=<token>`) |
+| `/api/auth/reset-password` | `POST` | 10 / min / IP | Validates token from `reset_tokens`, updates `users.password_hash`, and deletes used token |
 | `/api/user/sync` | `POST` | Authenticated | Merges or replaces user's `cart` and `wishlist` in Neon `users` |
 | `/api/user/orders` | `GET` | Authenticated | Syncs latest `Orders` statuses from Sheet into Neon and returns user's order history |
 
@@ -244,6 +252,22 @@ erDiagram
     TEXT key PK
     TEXT value
     TIMESTAMPTZ updated_at
+  }
+
+  site_content {
+    TEXT id PK
+    JSONB data
+    TIMESTAMPTZ updated_at
+  }
+
+  media_assets {
+    TEXT id PK
+    TEXT key
+    TEXT url
+    TEXT original_name
+    INTEGER width
+    INTEGER height
+    TIMESTAMPTZ created_at
   }
 
   users ||--o{ orders : "places"
