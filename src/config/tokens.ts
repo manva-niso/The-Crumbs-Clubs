@@ -35,7 +35,7 @@ export const TOKENS = {
   frames: {
     mascotIntroBasePath: "/frames/mascot-intro",
     defaultManifest: {
-      frameCount: 210,
+      frameCount: 77,
       width: 1280,
       height: 720,
       bgColor: "#5c1219",
