@@ -88,3 +88,10 @@ Runs:
 2. Import the project in Vercel.
 3. Add all environment variables from `.env.example` in Vercel Project Settings.
 4. Deploy! Next.js App Router, ISR, and API routes work out of the box.
+
+---
+
+## 7. Further Documentation
+
+- [**How It Was Built (From Scratch Walkthrough)**](Docs/HOW_IT_WAS_BUILT.md) — Complete file map, tech stack rationale, and how every feature works under the hood.
+- [**System Architecture, Flows & Schemas**](Docs/ARCHITECTURE_AND_FLOWS.md) — Mermaid diagrams, API routes, and Neon Postgres / Google Sheets schemas.
