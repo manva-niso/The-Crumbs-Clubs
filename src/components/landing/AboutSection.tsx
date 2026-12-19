@@ -16,6 +16,13 @@ gsap.registerPlugin(ScrollTrigger);
 
 const MASCOT_CROP = { x: 0.14, y: 0.05, w: 0.6, h: 0.88 } as const;
 const MASCOT_MOBILE_CROP = { x: 0.13, y: 0.05, w: 0.74, h: 0.88 } as const;
+/**
+ * Preserve the original 210-frame scroll pacing while stopping at frame 77.
+ * Reaches frame 77 at the exact same scroll position (76 / 209) and holds there.
+ */
+const ORIGINAL_FRAME_COUNT = 210;
+const KEPT_FRAME_COUNT = 77;
+const HOLD_AT_PROGRESS = (KEPT_FRAME_COUNT - 1) / (ORIGINAL_FRAME_COUNT - 1);
 
 export function AboutSection({
   onBgColorChange,
@@ -61,7 +68,8 @@ export function AboutSection({
         end: "bottom 25%",
         scrub: true,
         onUpdate: (self) => {
-          frameRef.current?.draw(self.progress);
+          const mapped = Math.min(1, self.progress / HOLD_AT_PROGRESS);
+          frameRef.current?.draw(mapped);
         },
       });
 
