@@ -78,9 +78,9 @@ export function Navbar({
   return (
     <>
       <header className="sticky top-0 z-40 border-b border-[#D08F33]/25 bg-[#6E0C10] text-[#FAF1DF] shadow-md">
-        <div className="mx-auto flex h-20 w-full max-w-[1440px] items-center justify-between gap-2 pl-5 pr-2 sm:pl-10 sm:pr-4 md:h-24 lg:pl-14 lg:pr-5">
+        <div className="mx-auto flex h-20 w-full max-w-[1440px] items-center justify-between gap-1.5 px-2.5 sm:pl-10 sm:pr-4 md:h-24 lg:pl-14 lg:pr-5">
           {/* Left: Hamburger (mobile) + Logo [PLACEHOLDER] */}
-          <div className="flex min-w-0 items-center gap-2 sm:gap-3">
+          <div className="flex min-w-0 flex-1 items-center gap-1.5 sm:gap-3">
             <button
               type="button"
               onClick={() => setActivePanel(activePanel === "menu" ? "none" : "menu")}
@@ -94,14 +94,14 @@ export function Navbar({
             <Link
               href="/#home"
               aria-label="The Crumbs Club — Home"
-              className="flex min-w-0 shrink-0 items-center gap-2.5 rounded-full py-1 pr-1 focus-visible:outline-[#D08F33] sm:gap-3 sm:pr-2"
+              className="flex min-w-0 items-center gap-2 rounded-full py-1 pr-1 focus-visible:outline-[#D08F33] sm:gap-3 sm:pr-2"
             >
               <img
                 src={logoRoundel || "/brand/logo-roundel.webp"}
                 alt={`${brandName} emblem`}
-                className="h-12 w-12 shrink-0 rounded-full border border-[#D08F33]/60 object-cover sm:h-14 sm:w-14 md:h-16 md:w-16"
+                className="h-10 w-10 shrink-0 rounded-full border border-[#D08F33]/60 object-cover sm:h-14 sm:w-14 md:h-16 md:w-16"
               />
-              <span className="truncate font-serif text-base font-semibold tracking-tight sm:text-xl lg:text-2xl">
+              <span className="truncate font-serif text-sm font-semibold tracking-tight sm:text-xl lg:text-2xl">
                 {brandName}
                 <span className="sr-only"> (Placeholder logo)</span>
               </span>
@@ -109,7 +109,7 @@ export function Navbar({
           </div>
 
           {/* Right: Desktop Nav Links + Cart, Wishlist, Account icons */}
-          <div className="flex items-center gap-1 md:gap-4 lg:gap-6">
+          <div className="flex shrink-0 items-center gap-1 md:gap-4 lg:gap-6">
             <nav aria-label="Main navigation" className="hidden items-center gap-1.5 md:flex">
               {SITE_CONFIG.navLinks.map((link) => {
                 const active = isLinkActive(link.href, link.anchor);
@@ -129,16 +129,16 @@ export function Navbar({
               })}
             </nav>
 
-            <div className="flex items-center gap-1">
+            <div className="flex shrink-0 items-center gap-0.5 sm:gap-1">
               <button
                 type="button"
                 onClick={() => setActivePanel(activePanel === "cart" ? "none" : "cart")}
                 aria-label={`Open cart (${cartCount} items)`}
-                className="relative inline-flex h-12 w-12 items-center justify-center rounded-full text-[#FAF1DF] hover:bg-white/10"
+                className="relative inline-flex h-11 w-11 items-center justify-center rounded-full text-[#FAF1DF] hover:bg-white/10 sm:h-12 sm:w-12"
               >
-                <ShoppingCart className="h-6 w-6" aria-hidden="true" />
+                <ShoppingCart className="h-5 w-5 sm:h-6 sm:w-6" aria-hidden="true" />
                 {cartCount > 0 && (
-                  <span className="absolute right-1 top-1 flex h-5 min-w-[1.25rem] items-center justify-center rounded-full bg-[#D08F33] px-1 text-[11px] font-bold text-[#2D1214]">
+                  <span className="absolute right-0.5 top-0.5 flex h-5 min-w-[1.25rem] items-center justify-center rounded-full bg-[#D08F33] px-1 text-[11px] font-bold text-[#2D1214] sm:right-1 sm:top-1">
                     {cartCount}
                   </span>
                 )}
@@ -148,11 +148,11 @@ export function Navbar({
                 type="button"
                 onClick={() => setActivePanel(activePanel === "wishlist" ? "none" : "wishlist")}
                 aria-label={`Open wishlist (${wishlistCount} saved)`}
-                className="relative inline-flex h-12 w-12 items-center justify-center rounded-full text-[#FAF1DF] hover:bg-white/10"
+                className="relative inline-flex h-11 w-11 items-center justify-center rounded-full text-[#FAF1DF] hover:bg-white/10 sm:h-12 sm:w-12"
               >
-                <Heart className="h-6 w-6" aria-hidden="true" />
+                <Heart className="h-5 w-5 sm:h-6 sm:w-6" aria-hidden="true" />
                 {wishlistCount > 0 && (
-                  <span className="absolute right-1 top-1 flex h-5 min-w-[1.25rem] items-center justify-center rounded-full bg-[#DFA5A0] px-1 text-[11px] font-bold text-[#6E0C10]">
+                  <span className="absolute right-0.5 top-0.5 flex h-5 min-w-[1.25rem] items-center justify-center rounded-full bg-[#DFA5A0] px-1 text-[11px] font-bold text-[#6E0C10] sm:right-1 sm:top-1">
                     {wishlistCount}
                   </span>
                 )}
@@ -162,9 +162,9 @@ export function Navbar({
                 type="button"
                 onClick={() => setActivePanel(activePanel === "account" ? "none" : "account")}
                 aria-label={session?.user ? "Open account menu" : "Sign in or register"}
-                className="relative inline-flex h-12 w-12 items-center justify-center rounded-full text-[#FAF1DF] hover:bg-white/10"
+                className="relative inline-flex h-11 w-11 items-center justify-center rounded-full text-[#FAF1DF] hover:bg-white/10 sm:h-12 sm:w-12"
               >
-                <User className="h-6 w-6" aria-hidden="true" />
+                <User className="h-5 w-5 sm:h-6 sm:w-6" aria-hidden="true" />
               {session?.user && (
                 <span
                   className="absolute bottom-2 right-2 h-2.5 w-2.5 rounded-full border border-[#6E0C10] bg-[#D08F33]"
