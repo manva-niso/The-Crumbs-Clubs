@@ -38,7 +38,7 @@ export function PacksSection({
   const renderPackRow = (pack: PackWithItems, compact = false) => {
     const inclusionsSummary = pack.items.map((i) => i.item_label).join(" · ");
     return (
-      <li key={pack.id} className={compact ? "flex flex-1" : ""}>
+      <li key={pack.id} className={compact && packs.length <= 3 ? "flex flex-1" : compact ? "shrink-0" : ""}>
         <button
           type="button"
           onClick={() => setSelectedPack(pack)}
@@ -132,8 +132,13 @@ export function PacksSection({
                   menuRect: x={rect.x} y={rect.y} w={rect.w} h={rect.h}
                 </span>
               )}
-              <ul className="flex flex-1 flex-col justify-between gap-2.5 overflow-y-auto pr-1 lg:gap-3.5">
-                {packs.slice(0, 6).map((pack) => renderPackRow(pack, true))}
+              <ul
+                data-lenis-prevent
+                className={`flex min-h-0 flex-1 flex-col gap-2.5 overflow-y-auto overscroll-contain pr-1 lg:gap-3.5 ${
+                  packs.length <= 3 ? "justify-between" : ""
+                }`}
+              >
+                {packs.map((pack) => renderPackRow(pack, true))}
               </ul>
               <p className="pt-2 text-center text-xs font-medium text-[#6E0C10]">
                 {footnote}
